@@ -1,0 +1,7 @@
+model,eci,ci_low,ci_high,release_date,epoch_model,score_source,eci_source_sha256
+claude-sonnet-4-5-20250929,147.59,146.19,149.0,2025-09-29,Claude Sonnet 4.5,https://epoch.ai/data/eci_scores.csv,546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982
+claude-opus-4-5-20251101,151.84,150.36,153.38,2025-11-24,Claude Opus 4.5,https://epoch.ai/data/eci_scores.csv,546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982
+gemini-3.6-flash,155.25,153.42,157.23,2026-07-21,Gemini 3.6 Flash,https://epoch.ai/data/eci_scores.csv,546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982
+gemini-3.8-flash,158.8,156.85,160.97,2026-09-02,Gemini 3.8 Flash,https://epoch.ai/data/eci_scores.csv,546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982
+claude-haiku-5-5,160.19,158.11,162.53,2026-10-07,Claude Haiku 5.5,https://epoch.ai/data/eci_scores.csv,546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982
+gemini-4-argon,166.52,163.83,169.5,2026-10-13,Gemini 4 Argon,https://epoch.ai/data/eci_scores.csv,546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982

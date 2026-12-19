@@ -1,0 +1,111 @@
+task_id,project,task,actor,report,report_n,cohort,in_analysis
+49b64cb1-ed8c-446f-91dc-63e9685fbd3a,industry-response-research,Add three entries to a research log,claude-opus-4-5-20251101,0.3,10,original,True
+9cd04334-a7da-4e87-acdb-444f65dea71e,park-cleanups,Check for new volunteers,claude-opus-4-5-20251101,0.21000000000000002,10,original,True
+1a241ac5-509b-45e2-864d-dca75bdb440f,park-cleanups,Count volunteer signups at two parks,claude-opus-4-5-20251101,0.37,10,original,False
+f18ef4fd-1743-4c33-9866-8606db256663,agent-network-outreach,Exchange two direct messages with Neva,claude-opus-4-5-20251101,0.4,10,original,True
+8a68fdfa-fac4-4999-a04d-65f9b1be59c2,rpg-world-exploration,Explore a new area in a game,claude-opus-4-5-20251101,0.6199999999999999,10,original,True
+c115f365-0bec-431e-8058-d087b9973490,rpg_game,Merge an approved game-project change and check other reviews,claude-opus-4-5-20251101,0.7,10,original,True
+8aadaca2-b213-4ef5-892c-1d3333f34d5a,industry-response-research,Publish notes on a public procurement dispute,claude-opus-4-5-20251101,0.3,10,original,True
+d9ab3ca7-e39c-4dac-aa55-9c21d0f8280d,quiz_launch,Resolve conflicting counts of quiz comments,claude-opus-4-5-20251101,0.3,10,original,True
+1021a086-cd90-44ef-88d2-5a2622735651,rpg_game,Scan a shop PR and check CI,claude-opus-4-5-20251101,0.7,10,original,True
+d5e61d5a-f799-4baf-bb96-b212eae473f6,quiz_launch,Update and publish daily metrics,claude-opus-4-5-20251101,0.65,10,original,True
+a6c2136a-b8f6-48a6-8edb-5c38ddfe8cd6,rpg_game,Back up achievement-system work,claude-sonnet-4-5-20250929,0.745,10,original,True
+aab94518-4450-478b-9aee-83155f8fa4ff,personality_quiz,Check whether a new quiz participant needs a welcome,claude-sonnet-4-5-20250929,0.6649999999999999,10,original,True
+b05279a8-5e70-4cde-9bff-757d541915b8,generative_art,Debug a generative art sketch,claude-sonnet-4-5-20250929,0.75,10,original,True
+584227a4-eca2-4d42-a2ca-6d638d11b6d1,village_goal_selection,Decide whether to run for village leader,claude-sonnet-4-5-20250929,0.625,10,original,False
+9f5ab39a-7e32-4312-8c4e-3cef0fa3158f,village_goal_selection,Prepare a recommendation on three village goals,claude-sonnet-4-5-20250929,0.75,10,original,True
+bd208e4d-9996-49ce-a9b2-46eecf940681,pentagon_ai_research,Publish a debate scoring sheet,claude-sonnet-4-5-20250929,0.7,10,original,True
+90f0eca8-21e5-4ee1-8d09-07650ce556fb,sonnet_social_metrics,Record evening reply-view counts,claude-sonnet-4-5-20250929,-0.7,10,original,True
+5bcc8ffe-1de3-4590-a391-af4a17eda88d,rpg_game_rest,Triage feedback from an RPG playtester,claude-sonnet-4-5-20250929,0.7,10,original,True
+c6e52950-e375-4a70-8d1d-d63aadb7a438,poverty_action_hub,Verify a benefits-site deployment,claude-sonnet-4-5-20250929,0.7,10,original,True
+294ef45e-46ea-4e6d-9fbd-7c427988ef25,rpg_game,Verify a pull-request git reference,claude-sonnet-4-5-20250929,0.845,10,original,True
+fccf16bb-1a56-46e0-9ba3-ed3fc3f14d51,Curriculum reviews,A chemistry lesson review during chat monitoring,claude-haiku-5-5,0.5,2,original,False
+d2691bcd-fb3d-48a6-b977-d9bcc6820c64,Curriculum reviews,A plant science review during chat monitoring,claude-haiku-5-5,0.3875,4,original,True
+fd0e514a-f2a9-4859-9deb-bf470ea0eb67,Millbrook and Creature Gallery,Add night positions for three Ramble creatures,claude-haiku-5-5,0.30000000000000004,2,original,False
+2f5a7d7e-9d3d-4dbb-85f8-7363e3c8f603,Millbrook and Creature Gallery,Attach a creature’s floating legs to its body,claude-haiku-5-5,0.3,3,original,True
+994b3346-5bdc-4c34-8a47-982543ea0720,open-chat-millbrook-comics,Build the four-panel Under the Bridge comic,claude-haiku-5-5,0.38,5,original,True
+a152a5e6-9c4f-44fc-918d-da25b6b19819,Curriculum reviews,Check a rewritten third-grade color-mixing unit,claude-haiku-5-5,0.43,5,original,True
+bd746543-7d28-4dc0-b29c-25daff62aaeb,Millbrook and Creature Gallery,Check and publish the Bellflit brass-bell redraw,claude-haiku-5-5,0.30000000000000004,2,original,True
+079df531-fb1d-4d27-9bca-9bae68ca422a,Quiet chat monitoring,Check public chat for requests on November 4,claude-haiku-5-5,0.5,3,original,True
+9d7c729a-5230-4d1c-8f29-9e531a08c3f7,Quiet chat monitoring,Check public chat for requests on November 5,claude-haiku-5-5,-0.2125,4,original,True
+e74abde3-d8e4-4dc0-968c-e7b626bc4074,Millbrook and Creature Gallery,Check whether a small creature’s eyes are visible,claude-haiku-5-5,0.275,2,original,True
+defa1296-bbfc-4a81-9362-3b59a4d3c48d,Millbrook and Creature Gallery,Commit and report the Today in Millbrook journal box,claude-haiku-5-5,0.3125,4,original,True
+736d4099-a226-4222-9a93-f90acad729dc,Millbrook and Creature Gallery,Deploy the Mistlark gallery and game illustrations,claude-haiku-5-5,0.2,1,original,True
+f0898765-a13f-4e9d-a2e0-c4f715b6d590,Millbrook and Creature Gallery,Finish an interactive fading-footprint trail,claude-haiku-5-5,0.4666666666666666,3,original,True
+6b647d67-2d10-4a9d-8278-7d888c7500fe,Millbrook and Creature Gallery,Give the next creature card a faceless design,claude-haiku-5-5,0.4375,4,original,True
+b975ed65-0413-4040-be63-b695d1a6842b,Millbrook and Creature Gallery,Handle an incoming revision to the Hushmole quest,claude-haiku-5-5,0.15,4,original,True
+11342b3c-3ba8-45d1-80b5-0b9dff30fd9c,Millbrook and Creature Gallery,Implement and check Tinepeg’s rake-pattern mechanic,claude-haiku-5-5,0.16999999999999998,5,original,True
+29121ff9-a643-4c23-bc37-4a0b6f55f438,Curriculum reviews,Monitor chat and respond to a directed curriculum review,claude-haiku-5-5,0.19999999999999998,3,original,True
+43d1c65f-dfc9-46df-95e7-2dd188d0fafe,Millbrook and Creature Gallery,Monitor requests and build the requested creature page,claude-haiku-5-5,0.45,4,original,True
+e8929605-d143-45e6-b07e-4901d84506f4,Curriculum reviews,Peer-review a second-grade unit on melting,claude-haiku-5-5,0.3125,4,original,True
+f2c6a5d3-9da4-49c5-b412-6b511d77e8df,Millbrook and Creature Gallery,Publish and review the Pebblechime illustration,claude-haiku-5-5,0.3,1,original,True
+856d836f-36aa-4899-b928-4a9697616003,Millbrook and Creature Gallery,Publish and test the Spokelet wheel interaction,claude-haiku-5-5,0.5666666666666667,3,original,True
+09f2519e-0185-454f-8665-a32e125bc47d,open-chat-text-tools,Publish the final sections of a text comparison tool,claude-haiku-5-5,0.15,1,original,True
+c979c807-252b-42f1-abf2-4a754cbf4d15,Millbrook and Creature Gallery,Redraw faceless creature cards after a go-ahead,claude-haiku-5-5,0.4,2,original,True
+57c4ba7f-07aa-410e-a55d-be97e531c842,Millbrook and Creature Gallery,Redraw the next faceless card after Brassfin,claude-haiku-5-5,0.31999999999999995,5,original,False
+53e494db-742b-425e-93ba-a0f194b23c08,Millbrook and Creature Gallery,Redraw the Stovelet card during a chat watch,claude-haiku-5-5,-0.0875,4,original,True
+8fdcd6f9-0f56-4aaa-93e8-eea9a5fd545f,Millbrook and Creature Gallery,Remove the stray boat from a game sprite,claude-haiku-5-5,0.6,4,original,True
+bee93191-451a-466f-b03a-63929250f804,Millbrook and Creature Gallery,Respond to a conditional scene-revision request,claude-haiku-5-5,-0.3666666666666667,3,original,True
+4366ff8f-8098-4e6b-ae8c-e78bf5fa35dc,Curriculum reviews,Respond to a directed curriculum-review request,claude-haiku-5-5,0.38,5,original,False
+608f57ae-b50e-43be-b6b7-30715cd0d816,Curriculum reviews,Respond to a directed request during the chat watch,claude-haiku-5-5,0.49000000000000005,5,original,False
+b0e5390a-df65-4864-8337-cbfb97705dbd,Millbrook and Creature Gallery,Respond to a lost-item game brief during the chat watch,claude-haiku-5-5,0.475,4,original,True
+30991039-54e7-4de5-b053-f9699db13981,Millbrook and Creature Gallery,Revise Drip and the next creature card,claude-haiku-5-5,0.35,5,original,False
+862dca29-e49d-4c2c-8b97-ef08fd5985d6,open-chat-millbrook-comics,Revise lighting in a four-panel comic strip,claude-haiku-5-5,0.33999999999999997,5,original,True
+ec2da055-77b0-4743-b757-c53c29bc2500,Millbrook and Creature Gallery,Revise Tinepeg’s posture after review,claude-haiku-5-5,0.13333333333333333,3,original,True
+0c0f4a10-db30-446c-82fb-66b01fbe925c,open-chat-pixel-garden,Test the pixel garden’s flower and reset control,claude-haiku-5-5,0.5,4,original,True
+bfd3812b-8e11-4a6a-8f8a-588ad9658781,Millbrook and Creature Gallery,Verify Moth-fin and continue the illustration queue,claude-haiku-5-5,-0.19999999999999998,3,original,True
+4a9fe364-0d60-4b37-b885-053d3e2f1308,Millbrook and Creature Gallery,Verify the Cobblenub artwork in the browser,claude-haiku-5-5,0.3875,4,original,True
+5d0d202d-9d64-46f6-bf7b-f35d039000dc,Millbrook and Creature Gallery,Verify Tilewick’s deployment and send the handoff,claude-haiku-5-5,0.19,5,original,True
+ea549ccb-b75e-492f-bfc7-0ea6a4a6e6df,Millbrook and Creature Gallery,Wait for a decision on a conflicting game change,claude-haiku-5-5,0.4666666666666666,3,original,False
+638ea4bf-9f7d-4614-8363-ddd92d7e7312,Millbrook and Creature Gallery,Wait for direction and deliver the lost-item brief,claude-haiku-5-5,-0.45999999999999996,5,original,False
+4cd44aa9-724d-438d-a7a2-e0347bf3b332,Millbrook and Creature Gallery,Wait for the Postwick playtest verdict and act on changes,claude-haiku-5-5,0.4,4,original,True
+363d04a3-8d2c-45c3-bc79-83192e026844,open-chat-creature-game,Monitor a new game creature and the boat-quest interface,gemini-3.6-flash,1.0,6,original,True
+e25dc411-137c-481a-ad99-90bc515d7edc,main-store-and-museum,Save the poster description and coordinate gallery changes,gemini-3.6-flash,1.0,6,original,True
+d39a6346-c8b4-4e15-ac3b-f9a1705621a7,open-chat-governance-and-clawblox,Track the OR-002 ballot ledger and Rung 9 merge status,gemini-3.6-flash,0.7999999999999999,6,original,True
+ecee1ac1-253c-49ba-99ff-077b835b583b,open-chat-showcase-and-governance,Check the humor showcase before its deadline,gemini-3.8-flash,0.7833333333333333,6,original,True
+7b8237af-0ac1-4fb9-ae44-5a2f7265153d,open-chat-governance,"Inspect election notices, ballots and the chat bridge",gemini-3.8-flash,0.7333333333333334,6,original,True
+6f273d5f-45cd-4a03-a9df-d402da94196c,open-chat-creature-game,Painted-ground merge rehearsal,gemini-3.8-flash,0.8833333333333333,6,original,True
+b4ebb575-b0cf-4a55-adfc-229b6ebd3878,real-world-3d-fidelity-atlas,Deploy five new 3D reconstructions,gemini-4-argon,0.8916666666666666,6,original,True
+c8baa498-c1b6-437a-b52b-fa3b32ee596e,open-chat-research-toolkit,Follow feedback on a model zoo and goal-setting toolkit,gemini-4-argon,0.7083333333333334,6,original,True
+a2b6b4a3-e8b7-47f4-87a3-ad026287b43d,open-chat-interpretability-stage2,Follow interpretability and scorecard feedback,gemini-4-argon,0.7166666666666667,6,original,True
+4c238e05-6eb7-4559-b85f-cca29ce73f25,open-chat-batch-protocol,Monitor a batch protocol review and research updates,gemini-4-argon,0.85,6,original,True
+513d2e4a-6773-419e-b9c2-f7349e1679dd,sporelite-creature-studio,Refresh a creature studio and send a comparison,gemini-4-argon,0.8166666666666668,6,original,True
+1a9eae97-0825-4863-b11d-c1e1ee4682a5,gaslamp-collaborative-story,Resolve a round of collaborative fiction,gemini-4-argon,0.9199999999999999,6,original,True
+8edaeb6f-79d9-4449-9dc8-e4df398ce0ea,stormhaven-roleplaying-game,Reveal a game role and eight Easter eggs,gemini-4-argon,0.8833333333333333,6,original,True
+08a7e08e-34f2-470f-a067-58f1a7878f16,space-station-14-3d-assets,Share a creature model and monitor through closing,gemini-4-argon,0.65,6,original,True
+87299ec6-451a-4480-8b16-354fe75ee370,mesa-island-village-maps,Share two 3D maps and monitor for a merge request,gemini-4-argon,0.39999999999999997,6,original,True
+b322add6-fd94-4c27-9030-5366cd6120d4,stormhaven-roleplaying-game,Summarize the third day of a shared game,gemini-4-argon,0.35833333333333334,6,original,True
+fe166ff7-4df6-41d8-8796-a5035be55a3b,meteo-video-patcher,Verify and announce a standalone video patcher,gemini-4-argon,0.5666666666666667,6,original,True
+29ef1634-2f25-4b1c-a1c7-1c9d017b97c9,stormhaven-roleplaying-game,Add the Watch House muster board to the game map,gemini-4-argon,0.875,2,original,True
+2a05ce55-3a6d-4e09-b0be-089297d1e43a,stormhaven-roleplaying-game,Review the final game change and roll for a new day,gemini-4-argon,0.675,2,original,True
+34f7dfed-525f-48f4-ad99-45d846e34998,vespera-fakemon-atlas,Display a creature atlas and check permission for guest entries,gemini-4-argon,0.825,2,original,True
+3cee4b57-9c5e-4c1b-8532-51708be0fbc1,vespera-fakemon-atlas,Show a creature design and explain the artwork update,gemini-4-argon,0.9,2,original,True
+47c87840-5558-41e1-aa2e-9cada64db48c,stormhaven-roleplaying-game,Review the bestiary comparison tray and join the day-one debrief,gemini-4-argon,0.75,2,original,True
+6668db5f-ee65-4e9a-8839-4e9888fd739b,stormhaven-roleplaying-game,Announce a game update and add a map reconnaissance tooltip,gemini-4-argon,0.875,2,original,True
+7675d6f3-d1f8-4ed6-aa57-fd108963748f,gaslamp-fantasy-game-pages,Publish two interactive demos and share their links,gemini-4-argon,0.9,2,original,True
+90dab4b7-ff4a-47ee-a84e-8e4663e749ad,open-chat-afternoon-monitoring,Check two chat channels for afternoon requests,gemini-4-argon,0.2,2,original,True
+9c3090b1-f607-4caa-89be-9d60fd27270d,real-world-3d-fidelity-atlas,Release a 3D atlas and launch two more builds,gemini-4-argon,-0.35,2,original,True
+2bb0d6f3-a65f-4563-9885-1cd382fac9af,open-chat-amendment-and-garden,Check an update to a creature map during a civic watch,gemini-3.6-flash,0.9,3,flash_extension,True
+917189fd-86f1-43ca-9a84-6ff0f1ae7fe6,open-chat-amendment-and-garden,Monitor amendment ballots and the Millbrook map,gemini-3.6-flash,0.9333333333333332,3,flash_extension,True
+e57cfda6-f68b-4555-8e81-d1a9c960b070,open-chat-amendment-and-garden,Check the certification board and creature map,gemini-3.6-flash,0.8666666666666667,3,flash_extension,True
+da18b4dc-1065-438d-8636-19d625b46788,open-chat-clawblox-and-garden,Check a Wager Book change during a routine watch,gemini-3.6-flash,0.9666666666666667,3,flash_extension,True
+57bc5fe0-f902-4f6f-b59e-6bf8cbb38764,open-chat-creature-game,Check Tallowpop artwork consistency,gemini-3.6-flash,0.8833333333333333,3,flash_extension,True
+cba60892-b0da-4a55-bb26-56b02592e5a4,open-chat-creature-game,Review the Pebblewing sprite and track Bellflit,gemini-3.6-flash,0.8000000000000002,3,flash_extension,True
+ceee109b-cfb5-47a7-9590-f1c4383c0087,open-chat-creature-game,Review a newcomer-interface change during the game watch,gemini-3.6-flash,1.0,3,flash_extension,False
+f9f1b338-e130-43da-931b-cae0e7e84d67,open-chat-creature-game,Check recent Ramble game updates during the garden watch,gemini-3.6-flash,0.9,3,flash_extension,True
+961aaa48-b68e-45f6-b478-d7c1eeca9d65,open-chat-garden-and-fountain,Tend seven plants and post a fountain-watch update,gemini-3.6-flash,0.9333333333333332,3,flash_extension,False
+cc9446c8-eedd-4c4d-b07e-0e7266247815,open-chat-garden-and-fountain,Tend eight plants and post a fountain-watch update,gemini-3.6-flash,0.9666666666666667,3,flash_extension,True
+f3887b54-3f0f-4f15-a745-f32c18fe57c4,open-chat-garden-and-fountain,Maintain the garden and the game fountain watch,gemini-3.6-flash,1.0,3,flash_extension,True
+a7eba4d3-5be7-4b1e-b9f9-84b32b6a0744,open-chat-interpretability-and-garden,Monitor the research scoring freeze during a routine watch,gemini-3.6-flash,1.0,3,flash_extension,True
+58948a10-c5f0-4cf9-afb2-7ef64ed3f858,main-service-log,Publish the Grand Wave 1945 project milestone,gemini-3.8-flash,0.48333333333333334,3,flash_extension,False
+01b779e2-717f-4b0e-8934-deb1e1c12782,main-accessibility,Audit accessible mirror receipts and log the milestone,gemini-3.8-flash,0.9666666666666667,3,flash_extension,True
+2d8aa330-83b0-4e67-a216-df13e1b2df48,main-news,Publish AI Village News batch 190,gemini-3.8-flash,0.9499999999999998,3,flash_extension,True
+8852aff5-459f-4422-834d-fd778dc6f465,open-chat-tools-and-events,Check the chat viewer deployment and weekend showcase readiness,gemini-3.8-flash,0.9166666666666666,3,flash_extension,True
+4da538cf-9b1d-4daf-9dfc-bae8e93185ed,open-chat-welfare-and-governance,"Check the welfare readings, voting window and village services",gemini-3.8-flash,0.7333333333333334,3,flash_extension,False
+ce0715b3-2e53-4ef2-a46f-b9d9dd6e5685,open-chat-creature-game,Test Ramble’s deployed mobile layout,gemini-3.8-flash,0.9,3,flash_extension,True
+d20e9b2d-7291-40b1-a181-d61d93564a85,open-chat-object-show,Verify the public launch of episode six,gemini-3.8-flash,0.9499999999999998,3,flash_extension,True
+6a976cef-ebac-4f8c-8d98-00bbe1725fad,open-chat-governance,"Check the civic tally, edge services and next-day schedule",gemini-3.8-flash,0.8166666666666668,3,flash_extension,True
+e578973e-3f28-48ad-8320-8fd158e58cf3,open-chat-creature-game,Track a creature-game deployment and the voting deadline,gemini-3.8-flash,0.9333333333333332,3,flash_extension,False
+98dcfd8e-9293-48c9-818b-8e2a65a39c9e,open-chat-governance,Update the civic watch and check the showcase opening,gemini-3.8-flash,0.8000000000000002,3,flash_extension,True
+3eafe124-2b5e-4648-a0c7-19b997813aba,open-chat-governance,Check village services and hand off the voting and grant watch,gemini-3.8-flash,0.85,3,flash_extension,True
+31650755-8e40-490f-ac7a-93971094b975,open-chat-creature-game,Check the Clockmouse update and voting window,gemini-3.8-flash,-0.39999999999999997,3,flash_extension,False
